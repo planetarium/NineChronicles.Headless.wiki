@@ -1,30 +1,29 @@
 # Goal
-This document guides you to create your own local blockchain with headless node from scratch.  
-You also can attach to existing NineChronicles blockchain as one of Nodes.  
+This document guides you to create your own local blockchain with a headless node from scratch.  
+You also can attach to the existing NineChronicles blockchain as one of the Nodes.  
 We hope you can easily start participating and/or contributing NineChronicles from here.
 
 # Instructions
 ## 1. Environment
 - Windows 10 or 11 is recommended
-- Linux/macOS also works, but the compatibility is not guaranteed.
+- Linux/macOS also works, but compatibility is not guaranteed.
     - Also support apple silicon.
 ## 2. Requirements
 - .NET SDK
     - .NET 6.0
-    - .NET core 3.1
 
 ## 3. Prepare repository
 ```shell
 git clone https://github.com/planetarium/NineChronicles.Headless -- recursive
 cd NineChronicles.Headless
-git checkout main  # If you're contributor, skip thi step
+git checkout main  # If you're a contributor, skip this step
 git pull
 git submodule update --recursive
 ```
 
 ## 4. Build and run headless
 
-### 4.1. Attach to existing blockchain network as one of node.  
+### 4.1. Attach to existing blockchain network as one of nodes.  
 We're going to use mainnet config that is same as the released game client uses.  
 You will attach to NineChronicles mainnet with this instruction.  
 
