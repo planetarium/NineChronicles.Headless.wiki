@@ -19,4 +19,3 @@
  - Libplanet.Headless.Tests
  - NineChronicles.Headless.Tests
  - NineChronicles.Headless.Executable.Tests
-
